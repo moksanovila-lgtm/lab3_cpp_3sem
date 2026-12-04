@@ -113,9 +113,7 @@ template <typename T>
 int Graph<T>::AddVertex(const T& data) {
     int oldCount = vertexCount;
     int newCount = oldCount + 1;
-
     ArraySequence<int> newMatrix;
-
     for (int i = 0; i < newCount; i++) {
         for (int j = 0; j < newCount; j++) {
             if (i < oldCount && j < oldCount) {
@@ -127,20 +125,16 @@ int Graph<T>::AddVertex(const T& data) {
             }
         }
     }
-
     vertices.PushBack(data);
     adjacencyMatrix = newMatrix;
     vertexCount = newCount;
-
     return oldCount;
 }
 
 template <typename T>
 void Graph<T>::RemoveVertex(int index) {
     if (index < 0 || index >= vertexCount)
-        throw std::out_of_range(
-            "Graph::RemoveVertex: index out of range"
-        );
+        throw std::out_of_range("Graph::RemoveVertex: index out of range");
     ArraySequence<T> newVertices;
     ArraySequence<int> newMatrix;
     for (int i = 0; i < vertexCount; i++) {

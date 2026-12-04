@@ -15,9 +15,7 @@ private:
     bool hasseBuilt = false;
 
     void InvalidateHasse();
-
     void ValidateIndex(int index) const;
-
     bool NameExists(const std::string& name, int exceptIndex = -1) const;
 
 public:
@@ -25,49 +23,33 @@ public:
 
     void Clear();
     int GetTaskCount() const;
-
     int AddTask(const std::string& name, const std::string& description = "");
-
     void RemoveTask(int index);
-
     void EditTask(
         int index,
         const std::string& name,
         const std::string& description
     );
-
     Task GetTask(int index) const;
-
     int FindTask(const std::string& name) const;
-
     void AddDependency(int from, int to);
     void RemoveDependency(int from, int to);
-
     bool HasDependency(int from, int to) const;
-
     ArraySequence<int> GetPredecessors(int index) const;
     ArraySequence<int> GetSuccessors(int index) const;
-
     bool CheckCycles() const;
-
     ArraySequence<int> FindMinimal() const;
     ArraySequence<int> FindMaximal() const;
     ArraySequence<int> FindAvailable() const;
-
     ArraySequence<int> GetLevels() const;
-
     bool IsAvailable(int index) const;
     bool IsCompleted(int index) const;
-
     void CompleteTask(int index);
     void UncompleteTask(int index);
-
     int GetCompletedCount() const;
     double GetProgress() const;
-
     void BuildHasse();
     bool IsHasseBuilt() const;
-
     const Graph<Task>& GetGraph() const;
     const Graph<Task>& GetHasse() const;
 };
@@ -146,9 +128,7 @@ inline Task GraphModel::GetTask(int index) const {
     return graph.GetVertexData(index);
 }
 
-inline int GraphModel::FindTask(
-    const std::string& name
-) const {
+inline int GraphModel::FindTask(const std::string& name) const {
     for (int i = 0; i < graph.GetVertexCount(); i++) {
         if (graph.GetVertexData(i).name == name)
             return i;
@@ -160,21 +140,15 @@ inline void GraphModel::AddDependency(int from, int to) {
     ValidateIndex(from);
     ValidateIndex(to);
     if (from == to)
-        throw std::invalid_argument(
-            "Task cannot depend on itself"
-        );
+        throw std::invalid_argument("Task cannot depend on itself");
     if (graph.HasEdge(from, to))
         return;
     if (IsCompleted(to) && !IsCompleted(from))
-        throw std::logic_error(
-            "Completed task cannot depend on unfinished task"
-        );
+        throw std::logic_error("Completed task cannot depend on unfinished task");
     graph.AddEdge(from, to);
     if (!PartialOrder<Task>::IsAcyclic(graph)) {
         graph.RemoveEdge(from, to);
-        throw std::invalid_argument(
-            "Dependency creates a cycle"
-        );
+        throw std::invalid_argument("Dependency creates a cycle");
     }
     InvalidateHasse();
 }

@@ -140,9 +140,7 @@ inline ArraySequence<int> PartialOrder<T>::GetLevels(const Graph<T>& g) {
     ArraySequence<int> queue;
     for (int i = 0; i < n; i++) {
         levels.PushBack(0);
-        inDegree.PushBack(
-            g.GetIncomingNeighbors(i).GetCount()
-        );
+        inDegree.PushBack(g.GetIncomingNeighbors(i).GetCount());
         if (inDegree.Get(i) == 0)
             queue.PushBack(i);
     }
@@ -163,8 +161,6 @@ inline ArraySequence<int> PartialOrder<T>::GetLevels(const Graph<T>& g) {
         }
     }
     if (processed != n)
-        throw std::invalid_argument(
-            "Graph contains a cycle"
-        );
+        throw std::invalid_argument("Graph contains a cycle");
     return levels;
 }
