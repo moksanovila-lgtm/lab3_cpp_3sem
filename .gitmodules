@@ -1,0 +1,3 @@
+[submodule "external/Sequence"]
+	path = external/Sequence
+	url = https://github.com/moksanovila-lgtm/laba_2_2_sem
