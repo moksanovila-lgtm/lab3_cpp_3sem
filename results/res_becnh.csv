@@ -1,0 +1,197 @@
+Размер графа: 10 вершин
+  Случайный DAG:
+    IsAcyclic    = 0.02 мс
+    Minimal  = 0.00 мс
+    Maximal  = 0.00 мс
+    Hasse (BFS)  = 0.12 мс
+    Hasse (Floyd)= 0.07 мс
+  Линейный граф:
+    IsAcyclic    = 0.01 мс
+    Minimal  = 0.00 мс
+    Maximal  = 0.00 мс
+    Hasse (BFS)  = 0.08 мс
+    Hasse (Floyd)= 0.06 мс
+  Плотный граф:
+    IsAcyclic    = 0.02 мс
+    Minimal  = 0.01 мс
+    Maximal  = 0.01 мс
+    Hasse (BFS)  = 0.09 мс
+    Hasse (Floyd)= 0.07 мс
+
+Размер графа: 50 вершин
+  Случайный DAG:
+    IsAcyclic    = 0.15 мс
+    Minimal  = 0.05 мс
+    Maximal  = 0.08 мс
+    Hasse (BFS)  = 10.70 мс
+    Hasse (Floyd)= 11.36 мс
+  Линейный граф:
+    IsAcyclic    = 0.08 мс
+    Minimal  = 0.03 мс
+    Maximal  = 0.03 мс
+    Hasse (BFS)  = 11.44 мс
+    Hasse (Floyd)= 10.12 мс
+  Плотный граф:
+    IsAcyclic    = 0.58 мс
+    Minimal  = 0.30 мс
+    Maximal  = 0.22 мс
+    Hasse (BFS)  = 20.50 мс
+    Hasse (Floyd)= 12.72 мс
+
+Размер графа: 100 вершин
+  Случайный DAG:
+    IsAcyclic    = 0.29 мс
+    Minimal  = 0.11 мс
+    Maximal  = 0.10 мс
+    Hasse (BFS)  = 135.17 мс
+    Hasse (Floyd)= 138.58 мс
+  Линейный граф:
+    IsAcyclic    = 0.24 мс
+    Minimal  = 0.09 мс
+    Maximal  = 0.09 мс
+    Hasse (BFS)  = 149.29 мс
+    Hasse (Floyd)= 140.97 мс
+  Плотный граф:
+    IsAcyclic    = 2.45 мс
+    Minimal  = 0.88 мс
+    Maximal  = 0.86 мс
+    Hasse (BFS)  = 174.24 мс
+    Hasse (Floyd)= 144.80 мс
+
+Размер графа: 200 вершин
+  Случайный DAG:
+    IsAcyclic    = 0.95 мс
+    Minimal  = 0.40 мс
+    Maximal  = 0.72 мс
+    Hasse (BFS)  = 2197.21 мс
+    Hasse (Floyd)= 2228.88 мс
+  Линейный граф:
+    IsAcyclic    = 0.84 мс
+    Minimal  = 0.32 мс
+    Maximal  = 0.32 мс
+    Hasse (BFS)  = 2274.60 мс
+    Hasse (Floyd)= 2163.77 мс
+  Плотный граф:
+    IsAcyclic    = 11.98 мс
+    Minimal  = 5.53 мс
+    Maximal  = 5.30 мс
+    Hasse (BFS)  = 2492.90 мс
+    Hasse (Floyd)= 2277.30 мс
+
+Размер графа: 500 вершин
+  Случайный DAG:
+    IsAcyclic    = 5.87 мс
+    Minimal  = 2.10 мс
+    Maximal  = 3.08 мс
+    Hasse (BFS)  = 86998.23 мс
+    Hasse (Floyd)= 84659.72 мс
+  Линейный граф:
+    IsAcyclic    = 4.92 мс
+    Minimal  = 1.93 мс
+    Maximal  = 1.88 мс
+    Hasse (BFS)  = 85376.77 мс
+    Hasse (Floyd)= 84532.79 мс
+  Плотный граф:
+    IsAcyclic    = 152.05 мс
+    Minimal  = 72.88 мс
+    Maximal  = 75.65 мс
+    Hasse (BFS)  = 95079.53 мс
+    Hasse (Floyd)= 85176.57 мсРазмер графа: 10 вершин
+  Случайный DAG:
+    IsAcyclic    = 0.02 мс
+    Minimal  = 0.00 мс
+    Maximal  = 0.00 мс
+    Hasse (BFS)  = 0.12 мс
+    Hasse (Floyd)= 0.07 мс
+  Линейный граф:
+    IsAcyclic    = 0.01 мс
+    Minimal  = 0.00 мс
+    Maximal  = 0.00 мс
+    Hasse (BFS)  = 0.08 мс
+    Hasse (Floyd)= 0.06 мс
+  Плотный граф:
+    IsAcyclic    = 0.02 мс
+    Minimal  = 0.01 мс
+    Maximal  = 0.01 мс
+    Hasse (BFS)  = 0.09 мс
+    Hasse (Floyd)= 0.07 мс
+
+Размер графа: 50 вершин
+  Случайный DAG:
+    IsAcyclic    = 0.15 мс
+    Minimal  = 0.05 мс
+    Maximal  = 0.08 мс
+    Hasse (BFS)  = 10.70 мс
+    Hasse (Floyd)= 11.36 мс
+  Линейный граф:
+    IsAcyclic    = 0.08 мс
+    Minimal  = 0.03 мс
+    Maximal  = 0.03 мс
+    Hasse (BFS)  = 11.44 мс
+    Hasse (Floyd)= 10.12 мс
+  Плотный граф:
+    IsAcyclic    = 0.58 мс
+    Minimal  = 0.30 мс
+    Maximal  = 0.22 мс
+    Hasse (BFS)  = 20.50 мс
+    Hasse (Floyd)= 12.72 мс
+
+Размер графа: 100 вершин
+  Случайный DAG:
+    IsAcyclic    = 0.29 мс
+    Minimal  = 0.11 мс
+    Maximal  = 0.10 мс
+    Hasse (BFS)  = 135.17 мс
+    Hasse (Floyd)= 138.58 мс
+  Линейный граф:
+    IsAcyclic    = 0.24 мс
+    Minimal  = 0.09 мс
+    Maximal  = 0.09 мс
+    Hasse (BFS)  = 149.29 мс
+    Hasse (Floyd)= 140.97 мс
+  Плотный граф:
+    IsAcyclic    = 2.45 мс
+    Minimal  = 0.88 мс
+    Maximal  = 0.86 мс
+    Hasse (BFS)  = 174.24 мс
+    Hasse (Floyd)= 144.80 мс
+
+Размер графа: 200 вершин
+  Случайный DAG:
+    IsAcyclic    = 0.95 мс
+    Minimal  = 0.40 мс
+    Maximal  = 0.72 мс
+    Hasse (BFS)  = 2197.21 мс
+    Hasse (Floyd)= 2228.88 мс
+  Линейный граф:
+    IsAcyclic    = 0.84 мс
+    Minimal  = 0.32 мс
+    Maximal  = 0.32 мс
+    Hasse (BFS)  = 2274.60 мс
+    Hasse (Floyd)= 2163.77 мс
+  Плотный граф:
+    IsAcyclic    = 11.98 мс
+    Minimal  = 5.53 мс
+    Maximal  = 5.30 мс
+    Hasse (BFS)  = 2492.90 мс
+    Hasse (Floyd)= 2277.30 мс
+
+Размер графа: 500 вершин
+  Случайный DAG:
+    IsAcyclic    = 5.87 мс
+    Minimal  = 2.10 мс
+    Maximal  = 3.08 мс
+    Hasse (BFS)  = 86998.23 мс
+    Hasse (Floyd)= 84659.72 мс
+  Линейный граф:
+    IsAcyclic    = 4.92 мс
+    Minimal  = 1.93 мс
+    Maximal  = 1.88 мс
+    Hasse (BFS)  = 85376.77 мс
+    Hasse (Floyd)= 84532.79 мс
+  Плотный граф:
+    IsAcyclic    = 152.05 мс
+    Minimal  = 72.88 мс
+    Maximal  = 75.65 мс
+    Hasse (BFS)  = 95079.53 мс
+    Hasse (Floyd)= 85176.57 мс
