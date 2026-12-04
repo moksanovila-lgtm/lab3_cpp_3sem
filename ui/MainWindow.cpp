@@ -91,8 +91,6 @@ MainWindow::MainWindow(QWidget* parent)
 }
 
 
-// Создание карточки статистики
-
 QWidget* MainWindow::CreateStatCard(
     const QString& title,
     QLabel*& value
@@ -120,8 +118,6 @@ QWidget* MainWindow::CreateStatCard(
     return card;
 }
 
-
-// Верхняя панель статистики
 
 QWidget* MainWindow::CreateStatisticsPanel() {
     auto* panel = new QWidget(this);
@@ -183,8 +179,6 @@ QWidget* MainWindow::CreateStatisticsPanel() {
     return panel;
 }
 
-
-// Левая панель со списком задач
 
 QWidget* MainWindow::CreateLeftPanel() {
     auto* panel = new QFrame(this);
@@ -307,8 +301,6 @@ QWidget* MainWindow::CreateLeftPanel() {
 }
 
 
-// Центральная панель с графом
-
 QWidget* MainWindow::CreateCenterPanel() {
     auto* panel = new QFrame(this);
 
@@ -412,8 +404,6 @@ QWidget* MainWindow::CreateCenterPanel() {
 }
 
 
-// Правая панель со свойствами задачи
-
 QWidget* MainWindow::CreateRightPanel() {
     auto* panel = new QFrame(this);
 
@@ -470,8 +460,6 @@ QWidget* MainWindow::CreateRightPanel() {
     details->addWidget(completeButton);
 
 
-    // Предшественники
-
     auto* predecessorsTitle = new QLabel(
         QStringLiteral("Предшественники"),
         detailsPanel
@@ -502,8 +490,6 @@ QWidget* MainWindow::CreateRightPanel() {
     details->addWidget(predecessorsList);
     details->addLayout(predecessorButtons);
 
-
-    // Последователи
 
     auto* successorsTitle = new QLabel(
         QStringLiteral("Последователи"),
@@ -536,8 +522,6 @@ QWidget* MainWindow::CreateRightPanel() {
     details->addLayout(successorButtons);
 
 
-    // Управление задачей
-
     auto* editButton = new QPushButton(
         QStringLiteral("Редактировать"),
         detailsPanel
@@ -559,8 +543,6 @@ QWidget* MainWindow::CreateRightPanel() {
 
     layout->addWidget(scroll, 1);
 
-
-    // Подключение сигналов
 
     connect(
         completeButton,
@@ -623,16 +605,12 @@ QWidget* MainWindow::CreateRightPanel() {
 }
 
 
-// Проверка выбранной задачи
-
 bool MainWindow::HasSelectedTask() const {
     return selectedIndex >= 0 &&
            selectedIndex <
                model->GetModel().GetTaskCount();
 }
 
-
-// Обновление статистики проекта
 
 void MainWindow::UpdateStatistics() {
     const GraphModel& data = model->GetModel();
@@ -678,8 +656,6 @@ void MainWindow::UpdateStatistics() {
     );
 }
 
-
-// Обновление списка задач
 
 void MainWindow::UpdateTaskList() {
     QSignalBlocker blocker(taskList);
@@ -769,8 +745,6 @@ void MainWindow::UpdateTaskList() {
     }
 }
 
-
-// Обновление свойств выбранной задачи
 
 void MainWindow::UpdateDetails() {
     bool valid = HasSelectedTask();
@@ -879,8 +853,6 @@ void MainWindow::UpdateDetails() {
     );
 
 
-    // Список предшественников
-
     for (size_t i = 0;
          i < predecessors.GetCount();
          i++) {
@@ -910,8 +882,6 @@ void MainWindow::UpdateDetails() {
         predecessorsList->addItem(item);
     }
 
-
-    // Список последователей
 
     for (size_t i = 0;
          i < successors.GetCount();
@@ -944,8 +914,6 @@ void MainWindow::UpdateDetails() {
 }
 
 
-// Обновление интерфейса при изменении модели
-
 void MainWindow::OnGraphChanged() {
     updating = true;
 
@@ -958,8 +926,6 @@ void MainWindow::OnGraphChanged() {
     updating = false;
 }
 
-
-// Обработка выбора задачи
 
 void MainWindow::OnTaskSelected(int index) {
     if (updating)
@@ -992,8 +958,6 @@ void MainWindow::OnTaskSelected(int index) {
 }
 
 
-// Добавление задачи
-
 void MainWindow::OnAddTask() {
     TaskDialog dialog(this);
 
@@ -1009,8 +973,6 @@ void MainWindow::OnAddTask() {
         graphView->SelectTask(index);
 }
 
-
-// Редактирование задачи
 
 void MainWindow::OnEditTask() {
     if (!HasSelectedTask())
@@ -1041,8 +1003,6 @@ void MainWindow::OnEditTask() {
 }
 
 
-// Удаление задачи
-
 void MainWindow::OnRemoveTask() {
     if (!HasSelectedTask())
         return;
@@ -1069,8 +1029,6 @@ void MainWindow::OnRemoveTask() {
 }
 
 
-// Изменение состояния задачи
-
 void MainWindow::OnToggleCompleted() {
     if (!HasSelectedTask())
         return;
@@ -1089,8 +1047,6 @@ void MainWindow::OnToggleCompleted() {
         graphView->SelectTask(index);
 }
 
-
-// Добавление зависимости
 
 void MainWindow::AddDependency(bool predecessor) {
     if (!HasSelectedTask())
@@ -1167,8 +1123,6 @@ void MainWindow::AddDependency(bool predecessor) {
 }
 
 
-// Удаление зависимости
-
 void MainWindow::RemoveDependency(bool predecessor) {
     if (!HasSelectedTask())
         return;
@@ -1204,8 +1158,6 @@ void MainWindow::RemoveDependency(bool predecessor) {
         graphView->SelectTask(index);
 }
 
-
-// Создание меню приложения
 
 void MainWindow::CreateMenu() {
     auto* fileMenu = menuBar()->addMenu(
@@ -1284,8 +1236,6 @@ void MainWindow::CreateMenu() {
     );
 }
 
-
-// Очистка проекта
 
 void MainWindow::OnClearProject() {
     if (model->GetModel().GetTaskCount() == 0)

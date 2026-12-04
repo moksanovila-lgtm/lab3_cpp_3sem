@@ -9,6 +9,7 @@
 
 #include <algorithm>
 #include <cmath>
+#include "GraphModel.hpp"
 
 GraphView::GraphView(
     QtGraphModel* model,
@@ -132,8 +133,6 @@ void GraphView::DrawGraph(
 
     items.resize(count);
 
-    // Создаём карточки задач
-
     for (int i = 0; i < count; i++) {
         Task task = data.GetTask(i);
 
@@ -174,8 +173,6 @@ void GraphView::DrawGraph(
 
         items[i] = item;
     }
-
-    // Создаём зависимости
 
     for (int from = 0; from < count; from++) {
         auto neighbors = graph.GetNeighbors(from);
@@ -227,8 +224,6 @@ void GraphView::DrawEdge(int from, int to) {
     );
 
     edge->setZValue(0);
-
-    // Наконечник стрелки
 
     constexpr qreal arrowSize = 10;
 

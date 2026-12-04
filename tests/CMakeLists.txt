@@ -12,6 +12,7 @@ FetchContent_MakeAvailable(googletest)
 add_executable(lab3_tests
     test_graph.cpp
     test_partial_order.cpp
+    test_graph_model.cpp
 )
 
 target_link_libraries(lab3_tests PRIVATE

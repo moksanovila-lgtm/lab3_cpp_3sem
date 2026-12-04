@@ -21,8 +21,6 @@ private:
     int selectedIndex = -1;
     bool updating = false;
 
-    // Статистика
-
     QLabel* totalLabel;
     QLabel* availableLabel;
     QLabel* blockedLabel;
@@ -30,13 +28,11 @@ private:
 
     QProgressBar* progressBar;
 
-    // Левая панель
 
     QListWidget* taskList;
     QLineEdit* searchEdit;
     QComboBox* filterBox;
 
-    // Правая панель
 
     QWidget* detailsPanel;
 
@@ -50,8 +46,6 @@ private:
 
     QPushButton* completeButton;
 
-    // Создание интерфейса
-
     QWidget* CreateStatisticsPanel();
     QWidget* CreateLeftPanel();
     QWidget* CreateCenterPanel();
@@ -64,13 +58,10 @@ private:
 
     void CreateMenu();
 
-    // Обновление интерфейса
-
     void UpdateStatistics();
     void UpdateTaskList();
     void UpdateDetails();
 
-    // Управление зависимостями
 
     void AddDependency(bool predecessor);
     void RemoveDependency(bool predecessor);

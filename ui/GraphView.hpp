@@ -6,6 +6,8 @@
 
 #include "QtGraphModel.hpp"
 #include "TaskItem.hpp"
+#include "Graph.hpp"
+#include "Task.hpp"
 
 enum class ViewMode {
     FullGraph,
